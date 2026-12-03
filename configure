@@ -50,6 +50,19 @@ echo "GraphvizDot=$GraphvizDot" >> ./paths.sh
 echo "MYPYTHONPATH=$MYPYTHONPATH" >> ./paths.sh
 echo "APACHE_USER_GROUP=$APACHE_USER_GROUP" >> ./paths.sh
 
+MORPH_ARCHIVE="morph_bin.tgz"
+MORPH_URL="https://github.com/samsaadhanii/scl/releases/download/morph_bin/${MORPH_ARCHIVE}"
+
+echo "Downloading morph binaries"
+wget -q --show-progress -O "$MORPH_ARCHIVE" "$MORPH_URL"
+
+mkdir -p morph_bin
+tar -xzf "$MORPH_ARCHIVE" --directory morph_bin
+echo "Morph binaries downloaded and extracted successfully."
+echo
+
+rm -f "$MORPH_ARCHIVE"
+
 echo "Configuration Completed"
 echo
 echo

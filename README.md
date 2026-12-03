@@ -1,5 +1,14 @@
 # Sanskrit Computational Linguistics Tools
 
+> [!IMPORTANT]
+> **Repository history has been rewritten!**
+> 
+> Morph binary blobs are removed from git tracking.
+>
+> If you cloned this repository before 3rd December 2026, please delete the existing local clone and perform a fresh clone.
+>
+> Do not run `git pull` on your existing clone.
+
 The distribution contains the following tools related to Sanskrit computations developed under the guidance of Amba Kulkarni since 2002.  
 
 1. Morph analyser
@@ -41,6 +50,7 @@ Samsaadhanii along with its dependencies is available as a [Docker](https://www.
 * python
 * default-jdk
 * timeout
+* wget
 * python3-pandas, python3-openpyxl, anytree, devtrans
 * Ocaml, Ocamlp4 patch
 
